@@ -1,0 +1,20 @@
+# Laboratorio 21 - Distribución Global y Control de Versiones
+
+Repositorio Docker Hub:
+https://hub.docker.com/r/TU_USUARIO/bci-web
+
+Comandos utilizados:
+
+docker login -u TU_USUARIO
+
+docker tag mi-web-personalizada:latest TU_USUARIO/bci-web:1.0.0
+
+docker tag mi-web-personalizada:latest TU_USUARIO/bci-web:stable
+
+docker push TU_USUARIO/bci-web:1.0.0
+
+docker push TU_USUARIO/bci-web:stable
+
+docker history TU_USUARIO/bci-web:stable
+
+docker run -d -p 8080:80 TU_USUARIO/bci-web:stable
